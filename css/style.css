@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit; }
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box; }
+
+body {
+  height: 100vh;
+  color: #2d3248;
+  font-family: "Kumbh Sans", sans-serif;
+  background-color: #19a2ae;
+  background-image: url(./bg-pattern-top.svg), url(./bg-pattern-bottom.svg);
+  background-position: right 52vw bottom 40vh, left 50vw top 50vh;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center; }
+
+.container {
+  width: 80%;
+  min-height: 90vh;
+  max-width: 350px; }
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5rem 30rem -8rem #000;
+  margin: 20rem 0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center; }
+  .card__img {
+    border-radius: 50%;
+    margin-top: -5rem;
+    border: 0.4rem solid white; }
+  .card__content {
+    padding: 2rem; }
+    .card__content-age {
+      margin-left: 0.5rem;
+      color: #969696;
+      font-weight: 400; }
+    .card__content-city {
+      color: #969696;
+      font-size: 1.6rem;
+      margin: 1rem 0; }
+  .card__details {
+    padding: 2rem;
+    width: 100%;
+    border-top: 0.1rem solid rgba(150, 150, 150, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-around; }
+  .card__detail {
+    padding: 1rem; }
+    .card__detail-num {
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 2.1rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.1rem; }
+    .card__detail-text {
+      font-size: 1.2rem;
+      letter-spacing: 0.2rem;
+      color: #969696; }
+
